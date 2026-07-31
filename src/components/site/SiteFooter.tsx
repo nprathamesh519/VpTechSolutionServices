@@ -15,12 +15,11 @@ export function SiteFooter() {
         <div className="grid gap-12 lg:grid-cols-[1.3fr_1fr_1fr_1fr]">
           <div>
             <div className="flex items-center gap-2.5">
-              <span
-                className="grid size-9 place-items-center rounded-xl text-[13px] font-bold text-primary-foreground"
-                style={{ background: "var(--gradient-brand)" }}
-              >
-                VP
-              </span>
+              <img
+                src="/favicon.png"
+                alt="VP Logo"
+                className="size-9 rounded-xl object-contain bg-white p-0.5 border border-border/40"
+              />
               <span className="font-display text-[15px] font-semibold">VPTechSolutionService</span>
             </div>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-muted-foreground">

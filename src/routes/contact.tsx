@@ -21,11 +21,11 @@ export const Route = createFileRoute("/contact")({
         property: "og:description",
         content: "Book a free consultation and get a clear scope, timeline and estimate.",
       },
-      { property: "og:url", content: "/contact" },
+      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/contact" },
       { name: "twitter:title", content: "Contact VPTechSolutionService" },
       { name: "twitter:description", content: "Book a free software consultation." },
     ],
-    links: [{ rel: "canonical", href: "/contact" }],
+    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/contact" }],
   }),
   component: Contact,
 });

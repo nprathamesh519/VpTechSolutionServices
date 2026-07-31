@@ -22,14 +22,14 @@ export const Route = createFileRoute("/services")({
         property: "og:description",
         content: "Websites, custom software, mobile apps, AI, ERP, CRM, cloud and long-term support.",
       },
-      { property: "og:url", content: "/services" },
+      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/services" },
       { name: "twitter:title", content: "Software Services — VPTechSolutionService" },
       {
         name: "twitter:description",
         content: "Web, mobile, AI, ERP, CRM and cloud software built for growing businesses.",
       },
     ],
-    links: [{ rel: "canonical", href: "/services" }],
+    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/services" }],
     scripts: [
       {
         type: "application/ld+json",

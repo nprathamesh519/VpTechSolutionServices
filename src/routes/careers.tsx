@@ -13,8 +13,9 @@ export const Route = createFileRoute("/careers")({
       { name: "description", content: "Work with modern tech stacks like React, Next.js, Flutter, and TensorFlow. Explore open roles and apply to join our digital headquarters." },
       { property: "og:title", content: "Careers at VPTechSolutionService" },
       { property: "og:description", content: "Join our team of developers, designers, and AI specialists." },
+      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/careers" },
     ],
-    links: [{ rel: "canonical", href: "/careers" }],
+    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/careers" }],
   }),
   component: Careers,
 });

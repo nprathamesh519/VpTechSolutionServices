@@ -91,6 +91,9 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "VPTechSolutionService" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
+      { name: "google-site-verification", content: import.meta.env.VITE_GOOGLE_SITE_VERIFICATION || "" },
+      { property: "og:image", content: "https://vp-tech-solution-services.vercel.app/og-image.png" },
+      { name: "twitter:image", content: "https://vp-tech-solution-services.vercel.app/og-image.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
@@ -100,7 +103,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
         rel: "stylesheet",
         href: "https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Manrope:wght@400;500;600;700&display=swap",
       },
-      { rel: "icon", href: "/favicon.ico", type: "image/x-icon" },
+      { rel: "icon", href: "/favicon.png", type: "image/png" },
     ],
     scripts: [
       {

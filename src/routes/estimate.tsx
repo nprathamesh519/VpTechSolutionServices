@@ -17,8 +17,11 @@ export const Route = createFileRoute("/estimate")({
         content:
           "Answer a few questions to calculate timeline estimates, generate development roadmaps, and compute automation ROI for your business software.",
       },
+      { property: "og:title", content: "Interactive Project Estimator & ROI Calculator" },
+      { property: "og:description", content: "Get timeline estimates, development roadmaps, and ROI calculations for your software project." },
+      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/estimate" },
     ],
-    links: [{ rel: "canonical", href: "/estimate" }],
+    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/estimate" }],
   }),
   component: Estimate,
 });

@@ -24,8 +24,9 @@ export const Route = createFileRoute("/blog/$slug")({
         { property: "og:title", content: b.title },
         { property: "og:description", content: b.excerpt },
         { property: "og:type", content: "article" },
+        { property: "og:url", content: `https://vp-tech-solution-services.vercel.app/blog/${params.slug}` },
       ],
-      links: [{ rel: "canonical", href: `/blog/${params.slug}` }],
+      links: [{ rel: "canonical", href: `https://vp-tech-solution-services.vercel.app/blog/${params.slug}` }],
     };
   },
   component: BlogDetail,
