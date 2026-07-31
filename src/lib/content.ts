@@ -13,6 +13,7 @@ export type Project = {
   challenges: string[];
   results: string[];
   future: string[];
+  demoUrl?: string;
 };
 
 export const projects: Project[] = [
@@ -22,6 +23,7 @@ export const projects: Project[] = [
     tagline: "AI-powered women's healthcare platform",
     category: "Healthcare",
     accent: "from-pink-500/80 to-purple-500/80",
+    demoUrl: "https://naari-care-rho.vercel.app/",
     overview:
       "NaariCare is a women's health platform combining machine learning prediction models with everyday tracking, doctor discovery and government scheme awareness.",
     problem:
@@ -59,6 +61,7 @@ export const projects: Project[] = [
     tagline: "Restaurant management and POS system",
     category: "Restaurant",
     accent: "from-orange-500/80 to-pink-500/80",
+    demoUrl: "https://dukaansathi-9qxt.onrender.com/",
     overview:
       "DukaanSathi runs the full restaurant floor: point of sale, kitchen display, QR ordering, inventory and reporting in a single real-time workspace.",
     problem:
@@ -85,11 +88,12 @@ export const projects: Project[] = [
     future: ["Multi-outlet management", "Loyalty programme", "Delivery aggregator sync"],
   },
   {
-    slug: "warranty-reminder",
-    name: "Warranty Reminder",
+    slug: "warranty-keeper",
+    name: "Warranty Keeper",
     tagline: "Never lose a warranty claim again",
     category: "Business Software",
     accent: "from-blue-500/80 to-cyan-500/80",
+    demoUrl: "https://warrentyapp.vercel.app/",
     overview:
       "A warranty management platform that stores product invoices, tracks expiry dates and emails reminders before coverage ends.",
     problem:
@@ -109,6 +113,69 @@ export const projects: Project[] = [
     challenges: ["Reliable scheduled email delivery", "Secure document storage per user"],
     results: ["Automated reminder pipeline", "All documents in one secure place"],
     future: ["OCR invoice parsing", "Mobile app", "Claim filing assistance"],
+  },
+  {
+    slug: "smart-cloud-vault",
+    name: "Smart Cloud Vault",
+    tagline: "Secure and fast cloud storage solution",
+    category: "Business Software",
+    accent: "from-blue-600/80 to-cyan-500/80",
+    demoUrl: "https://smart-cloud-vault.vercel.app",
+    overview:
+      "A secure cloud vault for storage, featuring instant uploads and sharing.",
+    problem:
+      "Traditional storage systems can be slow, clunky, and lack user control over public sharing links.",
+    research:
+      "Studied cloud storage patterns, transfer speeds, and encryption parameters.",
+    solution:
+      "A clean React-based vault offering secure access control, search indexing, and dashboard statistics.",
+    features: ["File Uploads", "Search Indexing", "Secure Storage", "Sharing Links", "Analytics Dashboard"],
+    stack: ["React", "Supabase", "Tailwind CSS", "Vercel"],
+    challenges: ["Handling concurrent uploads", "Providing sub-second search indexing"],
+    results: ["Fast load times", "Intuitive drag-and-drop storage structure", "Direct sharing hooks"],
+    future: ["Folder structures", "Advanced group permissions", "Offline editing support"],
+  },
+  {
+    slug: "smart-school",
+    name: "Smart School Management System",
+    tagline: "All-in-one platform for educational administration",
+    category: "Business Software",
+    accent: "from-purple-600/80 to-indigo-500/80",
+    demoUrl: "https://smartschool-steel.vercel.app/login",
+    overview:
+      "Smart School coordinates students, classes, attendance records, homework, and fees in a single dashboard.",
+    problem:
+      "Educational institutions struggle to keep parents, teachers, and administrators connected without manual registers.",
+    research:
+      "Evaluated administrative workflows in multiple schools and colleges to build simple tables.",
+    solution:
+      "A comprehensive system tracking attendance databases, grade cards, schedules, and fee collections.",
+    features: ["Student Portal", "Teacher Logins", "Attendance Tracking", "Fee Collections", "Report Cards"],
+    stack: ["React", "Node.js", "Express", "MongoDB"],
+    challenges: ["Complex multi-role access controls", "Realtime noticeboards across devices"],
+    results: ["Streamlined school tasks", "Elimination of paper tracking", "Fast portal updates"],
+    future: ["Online examinations", "Mobile notifications integration", "Bus telemetry support"],
+  },
+  {
+    slug: "alphacut-ai",
+    name: "AlphaCut AI",
+    tagline: "AI-powered video editing and automation tools",
+    category: "Business Software",
+    accent: "from-red-500/80 to-pink-500/80",
+    demoUrl: "https://alphacutai.vercel.app/",
+    overview:
+      "AlphaCut AI offers intelligence tools to edit, transcribe, and automate short-form content creation.",
+    problem:
+      "Manual video editing is tedious, slow, and expensive for content teams.",
+    research:
+      "Studied automated audio waveform analysis, auto-cropping ratios, and subtitle algorithms.",
+    solution:
+      "AI platform that automates cutting, subtitle generation, transcription, and social layout outputs.",
+    features: ["Audio transcription", "Automated Subtitles", "Smart Cropping", "Waveform editor", "Multi-format exports"],
+    stack: ["React", "Python", "FastAPI", "OpenAI API"],
+    challenges: ["Video processing speed", "Accurate transcript formatting on overlapping speech"],
+    results: ["Video generation time cut by 70%", "Accurate caption alignment", "Direct exports"],
+    future: ["Voice translation", "Advanced stock asset search", "Dynamic transition templates"],
   },
   {
     slug: "classy-castle",

@@ -15,7 +15,7 @@ interface LocationHub {
 const hubs: LocationHub[] = [
   { name: "Bengaluru, India", x: 67, y: 58, projects: "NaariCare, DukaanSathi", industry: "Healthcare & Retail POS", tech: "React, Python ML, Supabase", clients: 12 },
   { name: "San Francisco, USA", x: 18, y: 38, projects: "Cloud AutoSync", industry: "SaaS & AI Dev", tech: "Next.js, FastAPI, AWS", clients: 8 },
-  { name: "London, UK", x: 47, y: 32, projects: "Warranty Reminder Hub", industry: "Fintech & Security", tech: "React, Docker, Node.js", clients: 5 },
+  { name: "London, UK", x: 47, y: 32, projects: "Warranty Keeper Hub", industry: "Fintech & Security", tech: "React, Docker, Node.js", clients: 5 },
   { name: "Dubai, UAE", x: 59, y: 47, projects: "LogiFlow ERP", industry: "Real Estate & Logistics", tech: "React, Postgres, Node.js", clients: 6 },
   { name: "Tokyo, Japan", x: 84, y: 40, projects: "RoboCare AI", industry: "Robotics & Healthcare", tech: "Python ML, TensorFlow", clients: 3 },
   { name: "Sydney, Australia", x: 88, y: 80, projects: "Classy Castle Brand", industry: "Hospitality Web", tech: "Vite, Tailwind, Supabase", clients: 4 }

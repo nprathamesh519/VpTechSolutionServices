@@ -33,7 +33,7 @@ export const Route = createFileRoute("/about")({
 const story = [
   { title: "Learning", text: "Deep study of engineering fundamentals, product thinking and design." },
   { title: "Building Skills", text: "React, Flutter, Python and cloud infrastructure applied end to end." },
-  { title: "Creating Real Projects", text: "NaariCare, DukaanSathi and Warranty Reminder shipped as real products." },
+  { title: "Creating Real Projects", text: "NaariCare, DukaanSathi and Warranty Keeper shipped as real products." },
   { title: "Helping Businesses", text: "Restaurants, clinics and retail brands running on software we built." },
   { title: "Growing Company", text: "A small team with a strict standard for craft and communication." },
   { title: "Future Vision", text: "AI-first products serving businesses across India and beyond." },

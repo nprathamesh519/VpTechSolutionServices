@@ -1,5 +1,5 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight, Sparkles, ShieldCheck, Gauge, Layers, Smartphone, Handshake, MessagesSquare, LifeBuoy, Code2 } from "lucide-react";
+import { ArrowRight, Sparkles, ShieldCheck, Gauge, Layers, Smartphone, Handshake, MessagesSquare, LifeBuoy, Code2, ExternalLink } from "lucide-react";
 import { Aurora } from "@/components/site/Aurora";
 import { DeviceShowcase } from "@/components/site/DeviceShowcase";
 import { MagneticButton } from "@/components/site/MagneticButton";
@@ -226,7 +226,17 @@ function Home() {
                   </div>
                   <div className="flex flex-1 flex-col p-6">
                     <p className="text-sm leading-relaxed text-muted-foreground">{p.tagline}</p>
-                    <div className="mt-auto flex gap-2 pt-5">
+                    <div className="mt-auto flex flex-wrap gap-2 pt-5">
+                      {p.demoUrl && (
+                        <a
+                          href={p.demoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center gap-1.5 rounded-full bg-primary px-4 py-2 text-xs font-semibold text-primary-foreground hover:bg-primary/90 transition-colors shadow-sm"
+                        >
+                          Live Demo <ExternalLink className="size-3" />
+                        </a>
+                      )}
                       <Link
                         to="/projects/$slug"
                         params={{ slug: p.slug }}

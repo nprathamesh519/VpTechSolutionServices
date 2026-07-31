@@ -1,11 +1,12 @@
 import { useState } from "react";
 import { createFileRoute, Link } from "@tanstack/react-router";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ExternalLink } from "lucide-react";
 import { Aurora } from "@/components/site/Aurora";
 import { MagneticButton } from "@/components/site/MagneticButton";
 import { Reveal } from "@/components/site/Reveal";
 import { GlassCard, Section, SectionHeading } from "@/components/site/Primitives";
 import { ContactCTA, StatsBand, Testimonials } from "@/components/site/Sections";
+import { Counter } from "@/components/site/Counter";
 import { projects } from "@/lib/content";
 
 export const Route = createFileRoute("/portfolio")({
@@ -20,7 +21,7 @@ export const Route = createFileRoute("/portfolio")({
       { property: "og:title", content: "Real Projects That Solve Real Business Problems" },
       {
         property: "og:description",
-        content: "NaariCare, DukaanSathi, Warranty Reminder, Classy Castle and KW11 News.",
+        content: "NaariCare, DukaanSathi, Warranty Keeper, Classy Castle and KW11 News.",
       },
       { property: "og:url", content: "/portfolio" },
       { name: "twitter:title", content: "VPTechSolutionService Portfolio" },
@@ -91,6 +92,29 @@ function Portfolio() {
             ))}
           </div>
 
+          {/* Animated Counters */}
+          <div className="mt-10 mx-auto max-w-5xl">
+            <ul className="grid grid-cols-2 gap-4 md:grid-cols-4">
+              {[
+                { label: "Projects Completed", to: 25, suffix: "+" },
+                { label: "Happy Clients", to: 18, suffix: "+" },
+                { label: "Technologies Used", to: 15, suffix: "+" },
+                { label: "Support Available", to: 24, suffix: "/7" },
+              ].map((s, i) => (
+                <Reveal as="li" key={s.label} delay={i * 80}>
+                  <GlassCard className="text-center py-5 border-white/60">
+                    <p className="text-gradient font-display text-3xl font-bold">
+                      <Counter to={s.to} suffix={s.suffix} />
+                    </p>
+                    <p className="mt-1.5 text-[10px] font-bold uppercase tracking-wider text-muted-foreground">
+                      {s.label}
+                    </p>
+                  </GlassCard>
+                </Reveal>
+              ))}
+            </ul>
+          </div>
+
           <div className="mt-12 grid gap-6 lg:grid-cols-2">
             {shown.map((p, i) => (
               <Reveal key={p.slug} delay={i * 80}>
@@ -131,13 +155,25 @@ function Portfolio() {
                         </span>
                       ))}
                     </div>
-                    <Link
-                      to="/projects/$slug"
-                      params={{ slug: p.slug }}
-                      className="mt-6 inline-flex items-center gap-1.5 text-sm font-semibold text-primary"
-                    >
-                      View Case Study <ArrowRight className="size-3.5" aria-hidden="true" />
-                    </Link>
+                    <div className="mt-6 flex flex-wrap items-center gap-4">
+                      {p.demoUrl && (
+                        <a
+                          href={p.demoUrl}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="inline-flex items-center justify-center rounded-full bg-primary px-4 py-2.5 text-xs font-semibold text-primary-foreground hover:bg-primary/90 transition-colors shadow-sm"
+                        >
+                          Live Demo <ExternalLink className="ml-1 size-3" />
+                        </a>
+                      )}
+                      <Link
+                        to="/projects/$slug"
+                        params={{ slug: p.slug }}
+                        className="inline-flex items-center gap-1.5 text-sm font-semibold text-primary hover:text-primary/80 transition-colors"
+                      >
+                        View Case Study <ArrowRight className="size-3.5" aria-hidden="true" />
+                      </Link>
+                    </div>
                   </div>
                 </GlassCard>
               </Reveal>
