@@ -1,0 +1,66 @@
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+import { projects, services, blogPosts } from '../src/lib/content';
+
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+
+const BASE_URL = "https://vp-tech-solution-services.vercel.app";
+
+interface SitemapEntry {
+  path: string;
+  changefreq?: "weekly" | "monthly";
+  priority?: string;
+}
+
+const entries: SitemapEntry[] = [
+  { path: "/", changefreq: "weekly", priority: "1.0" },
+  { path: "/about", changefreq: "monthly", priority: "0.8" },
+  { path: "/services", changefreq: "monthly", priority: "0.9" },
+  { path: "/student-consultation", changefreq: "weekly", priority: "0.9" },
+  { path: "/portfolio", changefreq: "weekly", priority: "0.9" },
+  { path: "/estimate", changefreq: "monthly", priority: "0.7" },
+  { path: "/contact", changefreq: "monthly", priority: "0.7" },
+  { path: "/blog", changefreq: "weekly", priority: "0.8" },
+  { path: "/careers", changefreq: "monthly", priority: "0.7" },
+  { path: "/resources", changefreq: "weekly", priority: "0.8" },
+  { path: "/dashboard", changefreq: "weekly", priority: "0.7" },
+  ...services.map((s) => ({
+    path: `/services/${s.slug}`,
+    changefreq: "monthly" as const,
+    priority: "0.8",
+  })),
+  ...projects.map((p) => ({
+    path: `/projects/${p.slug}`,
+    changefreq: "monthly" as const,
+    priority: "0.8",
+  })),
+  ...blogPosts.map((b) => ({
+    path: `/blog/${b.slug}`,
+    changefreq: "weekly" as const,
+    priority: "0.7",
+  })),
+];
+
+const urls = entries.map((e) =>
+  [
+    `  <url>`,
+    `    <loc>${BASE_URL}${e.path}</loc>`,
+    e.changefreq ? `    <changefreq>${e.changefreq}</changefreq>` : null,
+    e.priority ? `    <priority>${e.priority}</priority>` : null,
+    `  </url>`,
+  ]
+    .filter(Boolean)
+    .join("\n"),
+);
+
+const xml = [
+  `<?xml version="1.0" encoding="UTF-8"?>`,
+  `<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">`,
+  ...urls,
+  `</urlset>`,
+].join("\n");
+
+fs.writeFileSync(path.join(__dirname, '../public/sitemap.xml'), xml);
+console.log('Sitemap generated successfully at public/sitemap.xml');
