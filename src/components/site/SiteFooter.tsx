@@ -1,9 +1,13 @@
-import { Link } from "@tanstack/react-router";
+import { Link, useRouter } from "@tanstack/react-router";
 import { Github, Linkedin, Mail, MessageCircle, Phone } from "lucide-react";
 import { Aurora } from "./Aurora";
 import { services, projects } from "@/lib/content";
 
 export function SiteFooter() {
+  const router = useRouter();
+  const pathname = router.state.location.pathname;
+  const isStudentPage = pathname === "/student-consultation";
+
   return (
     <footer className="relative mt-24 overflow-hidden border-t border-border/60 bg-surface-blue">
       <Aurora variant="lavender" className="opacity-70" />
@@ -43,27 +47,63 @@ export function SiteFooter() {
             </div>
           </div>
 
-          <FooterCol
-            title="Services"
-            items={services.slice(0, 6).map((s) => ({ label: s.name, to: "/services" }))}
-          />
-          <FooterCol
-            title="Projects"
-            items={projects.map((p) => ({ label: p.name, to: `/projects/${p.slug}` }))}
-          />
-          <FooterCol
-            title="Company"
-            items={[
-              { label: "About", to: "/about" },
-              { label: "Portfolio", to: "/portfolio" },
-              { label: "Cost Estimator", to: "/estimate" },
-              { label: "Document Center", to: "/resources" },
-              { label: "Join Careers", to: "/careers" },
-              { label: "Tech Blog", to: "/blog" },
-              { label: "Client Workspace", to: "/dashboard" },
-              { label: "Contact", to: "/contact" },
-            ]}
-          />
+          {isStudentPage ? (
+            <>
+              <FooterCol
+                title="Student Services"
+                items={[
+                  { label: "Idea Consultation", to: "/student-consultation#services" },
+                  { label: "Project Development", to: "/student-consultation#services" },
+                  { label: "Website / Mobile Apps", to: "/student-consultation#services" },
+                  { label: "AI / ML / Python Projects", to: "/student-consultation#services" },
+                  { label: "Viva Prep & Code walkthrough", to: "/student-consultation#services" },
+                ]}
+              />
+              <FooterCol
+                title="Documentation & Research"
+                items={[
+                  { label: "Project Report Writing", to: "/student-consultation#services" },
+                  { label: "SRS Requirements Guide", to: "/student-consultation#services" },
+                  { label: "IEEE Formatting Assistance", to: "/student-consultation#research-support" },
+                  { label: "Research Paper Support", to: "/student-consultation#research-support" },
+                  { label: "Submission Support", to: "/student-consultation#research-support" },
+                ]}
+              />
+              <FooterCol
+                title="Resources & FAQ"
+                items={[
+                  { label: "Free Checklists & PPTs", to: "/student-consultation#resources" },
+                  { label: "Advisors FAQ Center", to: "/student-consultation#faqs" },
+                  { label: "Privacy Policy & Confidentiality", to: "/student-consultation" },
+                  { label: "Contact Tech Advisors", to: "/student-consultation#contact" },
+                ]}
+              />
+            </>
+          ) : (
+            <>
+              <FooterCol
+                title="Services"
+                items={services.slice(0, 6).map((s) => ({ label: s.name, to: "/services" }))}
+              />
+              <FooterCol
+                title="Projects"
+                items={projects.map((p) => ({ label: p.name, to: `/projects/${p.slug}` }))}
+              />
+              <FooterCol
+                title="Company"
+                items={[
+                  { label: "About", to: "/about" },
+                  { label: "Portfolio", to: "/portfolio" },
+                  { label: "Cost Estimator", to: "/estimate" },
+                  { label: "Document Center", to: "/resources" },
+                  { label: "Join Careers", to: "/careers" },
+                  { label: "Tech Blog", to: "/blog" },
+                  { label: "Client Workspace", to: "/dashboard" },
+                  { label: "Contact", to: "/contact" },
+                ]}
+              />
+            </>
+          )}
         </div>
 
         <div className="mt-14 flex flex-col items-center justify-between gap-4 border-t border-border/60 pt-6 text-xs text-muted-foreground sm:flex-row">
