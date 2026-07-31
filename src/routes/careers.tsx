@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { createFileRoute } from "@tanstack/react-router";
-import { Sparkles, Heart, GraduationCap, Laptop, ShieldAlert, Award, FileText, CheckCircle, Upload } from "lucide-react";
+import { Sparkles, Heart, GraduationCap, Laptop, ShieldAlert, Award, FileText, CheckCircle, Upload, ArrowRight } from "lucide-react";
 import { Aurora } from "@/components/site/Aurora";
 import { Reveal } from "@/components/site/Reveal";
 import { GlassCard, Section, SectionHeading } from "@/components/site/Primitives";
