@@ -183,6 +183,7 @@ export const projects: Project[] = [
     tagline: "Premium business website",
     category: "Website",
     accent: "from-purple-500/80 to-blue-500/80",
+    demoUrl: "https://classy-sooty.vercel.app/",
     overview:
       "A modern, fully responsive brand website with a rich gallery and inquiry funnel designed to convert visitors into leads.",
     problem: "The business had no credible online presence and relied entirely on word of mouth.",
