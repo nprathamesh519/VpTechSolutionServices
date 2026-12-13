@@ -91,9 +91,11 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { property: "og:site_name", content: "VPTechSolutionService" },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "google-site-verification", content: "FECneY61l37L1zINtAuF_GsLTf212pnajFoy7GQ0pwI" },
-      { property: "og:image", content: "https://vp-tech-solution-services.vercel.app/og-image.png" },
-      { name: "twitter:image", content: "https://vp-tech-solution-services.vercel.app/og-image.png" },
+{
+  name: "google-site-verification",
+  content: "1aKS1Zg2Vb5l7lR435-5SDmxwnARI3HfP6sBnGXb1E8",
+},
+{ property: "og:image", content: "https://vp-tech-solution-services.vercel.app/og-image.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
