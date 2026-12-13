@@ -6,7 +6,7 @@ import { projects, services, blogPosts } from '../src/lib/content';
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 
-const BASE_URL = "https://vp-tech-solution-services.vercel.app";
+const BASE_URL = "https://www.vptechsolutionservice.in";
 
 interface SitemapEntry {
   path: string;
