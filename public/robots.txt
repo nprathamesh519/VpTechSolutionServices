@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://vp-tech-solution-services.vercel.app/sitemap.xml
+Sitemap: 
+https://www.vptechsolutionservice.in/sitemap.xml
