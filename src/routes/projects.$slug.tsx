@@ -25,11 +25,11 @@ export const Route = createFileRoute("/projects/$slug")({
         { property: "og:title", content: `${p.name} case study` },
         { property: "og:description", content: desc },
         { property: "og:type", content: "article" },
-        { property: "og:url", content: `https://vp-tech-solution-services.vercel.app/projects/${params.slug}` },
+        { property: "og:url", content: `https://www.vptechsolutionservice.in/projects/${params.slug}` },
         { name: "twitter:title", content: `${p.name} case study` },
         { name: "twitter:description", content: desc },
       ],
-      links: [{ rel: "canonical", href: `https://vp-tech-solution-services.vercel.app/projects/${params.slug}` }],
+      links: [{ rel: "canonical", href: `https://www.vptechsolutionservice.in/projects/${params.slug}` }],
       scripts: [
         {
           type: "application/ld+json",
@@ -37,9 +37,9 @@ export const Route = createFileRoute("/projects/$slug")({
             "@context": "https://schema.org",
             "@type": "BreadcrumbList",
             itemListElement: [
-              { "@type": "ListItem", position: 1, name: "Home", item: "https://vp-tech-solution-services.vercel.app/" },
-              { "@type": "ListItem", position: 2, name: "Portfolio", item: "https://vp-tech-solution-services.vercel.app/portfolio" },
-              { "@type": "ListItem", position: 3, name: p.name, item: `https://vp-tech-solution-services.vercel.app/projects/${params.slug}` },
+              { "@type": "ListItem", position: 1, name: "Home", item: "https://www.vptechsolutionservice.in/" },
+              { "@type": "ListItem", position: 2, name: "Portfolio", item: "https://www.vptechsolutionservice.in/portfolio" },
+              { "@type": "ListItem", position: 3, name: p.name, item: `https://www.vptechsolutionservice.in/projects/${params.slug}` },
             ],
           }),
         },

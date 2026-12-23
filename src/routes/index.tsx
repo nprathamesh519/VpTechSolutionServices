@@ -30,14 +30,14 @@ export const Route = createFileRoute("/")({
         content:
           "Modern websites, AI applications, mobile apps and enterprise software built for growing businesses.",
       },
-      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/" },
+      { property: "og:url", content: "https://www.vptechsolutionservice.in/" },
       { name: "twitter:title", content: "VPTechSolutionService" },
       {
         name: "twitter:description",
         content: "Premium software development: web, mobile, AI, cloud and enterprise systems.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/" }],
+    links: [{ rel: "canonical", href: "https://www.vptechsolutionservice.in/" }],
   }),
   component: Home,
 });

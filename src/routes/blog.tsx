@@ -14,9 +14,9 @@ export const Route = createFileRoute("/blog")({
       { name: "description", content: "Stay ahead with technology guides, software architecture insights, and business automation trends written by VPTechSolutionService engineers." },
       { property: "og:title", content: "VPTechSolutionService Tech Blog" },
       { property: "og:description", content: "Software development, AI, Cloud and Business Automation engineering insights." },
-      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/blog" },
+      { property: "og:url", content: "https://www.vptechsolutionservice.in/blog" },
     ],
-    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/blog" }],
+    links: [{ rel: "canonical", href: "https://www.vptechsolutionservice.in/blog" }],
   }),
   component: Blog,
 });

@@ -13,9 +13,9 @@ export const Route = createFileRoute("/resources")({
       { name: "description", content: "Download company brochures, website checklists, AI readiness frameworks, and software planning templates." },
       { property: "og:title", content: "VPTech Download & Document Center" },
       { property: "og:description", content: "Free software planning checklists, brochures, and technology guides." },
-      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/resources" },
+      { property: "og:url", content: "https://www.vptechsolutionservice.in/resources" },
     ],
-    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/resources" }],
+    links: [{ rel: "canonical", href: "https://www.vptechsolutionservice.in/resources" }],
   }),
   component: Resources,
 });

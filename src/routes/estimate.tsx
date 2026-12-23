@@ -19,9 +19,9 @@ export const Route = createFileRoute("/estimate")({
       },
       { property: "og:title", content: "Interactive Project Estimator & ROI Calculator" },
       { property: "og:description", content: "Get timeline estimates, development roadmaps, and ROI calculations for your software project." },
-      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/estimate" },
+      { property: "og:url", content: "https://www.vptechsolutionservice.in/estimate" },
     ],
-    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/estimate" }],
+    links: [{ rel: "canonical", href: "https://www.vptechsolutionservice.in/estimate" }],
   }),
   component: Estimate,
 });

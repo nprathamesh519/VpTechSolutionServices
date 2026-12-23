@@ -23,14 +23,14 @@ export const Route = createFileRoute("/portfolio")({
         property: "og:description",
         content: "NaariCare, DukaanSathi, Warranty Keeper, Classy Castle and KW11 News.",
       },
-      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/portfolio" },
+      { property: "og:url", content: "https://www.vptechsolutionservice.in/portfolio" },
       { name: "twitter:title", content: "VPTechSolutionService Portfolio" },
       {
         name: "twitter:description",
         content: "Healthcare, restaurant, automation and web platform case studies.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/portfolio" }],
+    links: [{ rel: "canonical", href: "https://www.vptechsolutionservice.in/portfolio" }],
   }),
   component: Portfolio,
 });

@@ -52,14 +52,14 @@ export const Route = createFileRoute("/student-consultation")({
         property: "og:description",
         content: "From project ideas to complete development, documentation, IEEE paper assistance, and viva prep. Book your FREE consultation.",
       },
-      { property: "og:url", content: "https://vp-tech-solution-services.vercel.app/student-consultation" },
+      { property: "og:url", content: "https://www.vptechsolutionservice.in/student-consultation" },
       { name: "twitter:title", content: "Student Project Consulting — VPTechSolutionService" },
       {
         name: "twitter:description",
         content: "Expert end-to-end guidance for Diploma, B.E., B.Tech., MCA, and M.Sc. final year projects.",
       },
     ],
-    links: [{ rel: "canonical", href: "https://vp-tech-solution-services.vercel.app/student-consultation" }],
+    links: [{ rel: "canonical", href: "https://www.vptechsolutionservice.in/student-consultation" }],
   }),
   component: StudentConsultation,
 });
