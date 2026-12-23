@@ -7,7 +7,7 @@ import { GlassCard, Section, SectionHeading } from "@/components/site/Primitives
 import { blogPosts, type BlogPost } from "@/lib/content";
 import { MagneticButton } from "@/components/site/MagneticButton";
 
-export const Route = createFileRoute("/blog")({
+export const Route = createFileRoute("/blog/")({
   head: () => ({
     meta: [
       { title: "VPTech Blog — Software Trends, AI & Cloud Insights" },

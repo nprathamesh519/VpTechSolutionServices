@@ -95,7 +95,6 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
   name: "google-site-verification",
   content: "1aKS1Zg2Vb5l7lR435-5SDmxwnARI3HfP6sBnGXb1E8",
 },
-{ property: "og:image", content: "https://www.vptechsolutionservice.in/og-image.png" },
     ],
     links: [
       { rel: "stylesheet", href: appCss },
